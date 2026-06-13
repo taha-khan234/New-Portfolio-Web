@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Taha Adnan — Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">TA<span class="dot">.</span></div>
+    <ul class="nav__links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about"    id="mlink-about"    class="mobile-link">About</a></li>
+      <li><a href="#skills"   id="mlink-skills"   class="mobile-link">Skills</a></li>
+      <li><a href="#projects" id="mlink-projects" class="mobile-link">Projects</a></li>
+      <li><a href="#contact"  id="mlink-contact"  class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero__bg">
+      <div class="hero__grid"></div>
+    </div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Hello, I'm</p>
+      <h1 class="hero__name">Taha Adnan</h1>
+      <div class="hero__title-wrap">
+        <span class="hero__title-prefix">&lt;</span>
+        <span class="hero__title-text" id="typedText"></span>
+        <span class="hero__cursor">|</span>
+        <span class="hero__title-suffix">/&gt;</span>
+      </div>
+      <p class="hero__desc">I craft fast, accessible, and visually precise interfaces that make users feel something.</p>
+      <div class="hero__cta">
+        <a href="#projects" class="btn btn--primary">View My Work</a>
+        <a href="#contact" class="btn btn--ghost">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section__label">01 — About</div>
+      <div class="about__grid">
+        <div class="about__text">
+          <h2 class="section__heading">Turning ideas into <em>living interfaces</em></h2>
+          <p>I'm a frontend developer with 4+ years of experience building polished, performant web applications. I care deeply about the intersection of design and engineering — where pixel precision meets clean code.</p>
+          <p>When I'm not pushing commits, I'm exploring creative coding, tinkering with WebGL, or hunting for the perfect espresso.</p>
+          <div class="about__stats">
+            <div class="stat">
+              <span class="stat__num">4+</span>
+              <span class="stat__label">Years Experience</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num">30+</span>
+              <span class="stat__label">Projects Shipped</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num">12+</span>
+              <span class="stat__label">Happy Clients</span>
+            </div>
+          </div>
+        </div>
+        <div class="about__visual">
+          <div class="about__card">
+            <div class="about__avatar">TA</div>
+            <div class="about__card-info">
+              <span class="about__card-name">Taha Adnan</span>
+              <span class="about__card-role">Frontend Developer</span>
+              <span class="about__card-location">📍 San Francisco, CA</span>
+            </div>
+            <div class="about__card-tags">
+              <span class="tag">Open to work</span>
+              <span class="tag tag--dim">React</span>
+              <span class="tag tag--dim">JavaScript</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section__label">02 — Skills</div>
+      <h2 class="section__heading">Tools I work with</h2>
+      <div class="skills__grid">
+
+        <div class="skill-card">
+          <div class="skill-card__icon">⚡</div>
+          <h3>Core</h3>
+          <ul>
+            <li>HTML5 </li>
+            <li>JavaScript </li>
+            <li>TypeScript</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">⚛</div>
+          <h3>Frameworks</h3>
+          <ul>
+            <li>React &amp; Next.js</li>
+            <li>Vue 3</li>
+            <li>Astro</li>
+            <li>Tailwind CSS</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">🔧</div>
+          <h3>Tooling</h3>
+          <ul>
+            <li>Vite / Webpack</li>
+            <li>Git &amp; GitHub</li>
+            <li>Figma</li>
+            <li>Storybook</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">🌐</div>
+          <h3>Backend &amp; Infra</h3>
+          <ul>
+            <li>Node.js &amp; Express</li>
+            <li>REST &amp; GraphQL</li>
+            <li>Vercel / Netlify</li>
+            <li>Docker basics</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section__label">03 — Projects</div>
+      <h2 class="section__heading">Things I've built</h2>
+      <div class="projects__grid">
+
+        <article class="project-card" data-index="01">
+          <div class="project-card__top">
+            <span class="project-card__num">01</span>
+            <div class="project-card__links">
+              <a href="#" aria-label="Live demo">↗</a>
+              <a href="#" aria-label="GitHub">⌥</a>
+            </div>
+          </div>
+          <h3 class="project-card__title">Luminary UI</h3>
+          <p class="project-card__desc">A component library built from scratch with React and TypeScript — accessible, theme-able, and zero dependencies.</p>
+          <div class="project-card__stack">
+            <span>React</span><span>TypeScript</span><span>Storybook</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-index="02">
+          <div class="project-card__top">
+            <span class="project-card__num">02</span>
+            <div class="project-card__links">
+              <a href="#" aria-label="Live demo">↗</a>
+              <a href="#" aria-label="GitHub">⌥</a>
+            </div>
+          </div>
+          <h3 class="project-card__title">Drift Dashboard</h3>
+          <p class="project-card__desc">Real-time analytics dashboard with WebSocket integration, animated charts, and a dark-mode-first design system.</p>
+          <div class="project-card__stack">
+            <span>Next.js</span><span>D3.js</span><span>WebSockets</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-index="03">
+          <div class="project-card__top">
+            <span class="project-card__num">03</span>
+            <div class="project-card__links">
+              <a href="#" aria-label="Live demo">↗</a>
+              <a href="#" aria-label="GitHub">⌥</a>
+            </div>
+          </div>
+          <h3 class="project-card__title">Folio CMS</h3>
+          <p class="project-card__desc">A headless CMS-driven portfolio builder with drag-and-drop layouts and instant preview mode.</p>
+          <div class="project-card__stack">
+            <span>Astro</span><span>Sanity</span><span>Tailwind</span>
+          </div>
+        </article>
+
+        <article class="project-card project-card--featured" data-index="04">
+          <div class="project-card__top">
+            <span class="project-card__num">04</span>
+            <div class="project-card__links">
+              <a href="#" aria-label="Live demo">↗</a>
+              <a href="#" aria-label="GitHub">⌥</a>
+            </div>
+          </div>
+          <h3 class="project-card__title">Terrain — 3D Web Experience</h3>
+          <p class="project-card__desc">An immersive 3D landing page experiment using Three.js and GLSL shaders. Procedurally generated terrain that reacts to mouse movement and scroll position.</p>
+          <div class="project-card__stack">
+            <span>Three.js</span><span>GLSL</span><span>GSAP</span><span>Vite</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section__label">04 — Contact</div>
+      <h2 class="section__heading">Let's work together</h2>
+      <p class="contact__sub">Have a project in mind or just want to say hi? My inbox is always open.</p>
+      <form class="contact__form" id="contactForm" novalidate>
+        <div class="form__row">
+          <div class="form__group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Jane Doe" required />
+          </div>
+          <div class="form__group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+          </div>
+        </div>
+        <div class="form__group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary">Send Message →</button>
+        <p class="form__status" id="formStatus"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="nav__logo">AC<span class="dot">.</span></span>
+      <div class="footer__links">
+        <a href="#">GitHub</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Twitter</a>
+      </div>
+      <span class="footer__copy">© 2026 Taha Adnan</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
